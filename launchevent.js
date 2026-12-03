@@ -33,4 +33,5 @@ item.notificationMessages.removeAsync(KEY, done);
 .catch(done);
 }
 
+Office.onReady();
 Office.actions.associate("checkSlot", checkSlot);
